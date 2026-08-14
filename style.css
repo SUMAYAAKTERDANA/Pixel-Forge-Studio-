@@ -1,0 +1,45 @@
+*{
+
+margin: 0;
+padding: 0;
+
+
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    background-color: #1A1A2E;
+    padding:15px 30px ;
+    color: white;
+
+}
+.navbar.logo{ font-size: 22 px; 
+font-weight: bold;   }
+
+/* .navbar.logo.forge {
+    color:#FF6B35;
+} */
+.menu a {
+    text-decoration: none;
+    color: white;
+    /* padding-right: 10px; */
+    display: flex;
+    gap: 10px;
+}
+.menu{display: flex;
+    gap: 10px;}
+
+    .navbar button{
+       color: white;
+       background-color: #FF6B35;
+       border:none;
+       padding: 5px 12px;
+    }
+    .banner{
+
+        background-image: linear-gradient(rgba(20, 15, 12, 0.65) ),url("./images/banner.jpg");
+        height: 40vh;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+    }
